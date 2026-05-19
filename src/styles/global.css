@@ -175,3 +175,8 @@ input {
   transform: translateY(-6px) scale(0.995);
   opacity: 0;
 }
+
+/* Gallery modal styles */
+.gallery-thumb img { display: block }
+.gallery-modal { z-index: 60 }
+.gallery-modal .close { position: absolute; right: 8px; top: 8px }

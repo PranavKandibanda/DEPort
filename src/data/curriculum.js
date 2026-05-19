@@ -47,6 +47,7 @@ export const projects = [
     objective:
       'Use timing and oscillation concepts to create a simple random-number style output circuit and analyze its behavior.',
     tools: '555 Timer, Multisim',
+    image: '/assets/images/distance-code.svg',
   },
   {
     title: 'Fireplace Control Circuit',
@@ -54,6 +55,7 @@ export const projects = [
     objective:
       'Convert a design brief into minimized logic with K-maps and NAND-only implementation for a compact control solution.',
     tools: 'K-Maps, NAND-only Optimization',
+    image: '/assets/images/escape-room-diagram.svg',
   },
   {
     title: 'Now Serving Deli Display',

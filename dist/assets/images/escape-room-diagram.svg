@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#052233"/>
+      <stop offset="1" stop-color="#023845"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <g transform="translate(60,50)" fill="none" stroke="#00ffd1" stroke-width="4">
+    <rect x="0" y="0" width="1080" height="680" rx="10" stroke-opacity="0.12"/>
+    <!-- stylized board traces -->
+    <path d="M40 80 H300 v40 H420 v-40 H820 v200 H1040" stroke-opacity="0.9" stroke-linecap="round"/>
+    <path d="M40 160 H220 v20 H360 v-20 H540 v140 H740 v60 H1040" stroke-opacity="0.7" stroke-linecap="round"/>
+    <!-- module boxes -->
+    <rect x="80" y="240" width="140" height="100" rx="8" stroke-opacity="0.6"/>
+    <rect x="260" y="240" width="140" height="100" rx="8" stroke-opacity="0.6"/>
+    <rect x="440" y="240" width="140" height="100" rx="8" stroke-opacity="0.6"/>
+    <rect x="620" y="240" width="140" height="100" rx="8" stroke-opacity="0.6"/>
+    <g font-family="Inter, Arial, sans-serif" font-size="18" fill="#9fffe6">
+      <text x="150" y="300" text-anchor="middle">Counter</text>
+      <text x="330" y="300" text-anchor="middle">Latch</text>
+      <text x="510" y="300" text-anchor="middle">Decoder</text>
+      <text x="690" y="300" text-anchor="middle">Display</text>
+    </g>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-size="14" fill="#9fffe6" opacity="0.9">
+    <text x="86" y="750">Escape Room - High-level wiring (illustrative)</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <g transform="translate(20,20)" fill="none" stroke="#b91c1c" stroke-width="3">
+    <rect x="0" y="0" width="1160" height="440" rx="8" stroke-opacity="0.08"/>
+    <path d="M60 80 H320 v40 H460 v-40 H760 v180 H1040" stroke-opacity="0.9" stroke-linecap="round"/>
+    <path d="M60 160 H300 v20 H420 v-20 H580 v120 H740 v60 H1040" stroke-opacity="0.7" stroke-linecap="round"/>
+    <rect x="80" y="260" width="140" height="100" rx="8" stroke-opacity="0.6"/>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-size="16" fill="#0f172a" opacity="0.95">
+    <text x="34" y="452">Counter and display wiring (illustrative)</text>
+  </g>
+</svg>
