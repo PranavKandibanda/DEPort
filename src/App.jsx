@@ -3,6 +3,7 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import UnitSection from './components/UnitSection'
 import ProjectGrid from './components/ProjectGrid'
+import StudentReflections from './components/StudentReflections'
 import OhmsLawCalculator from './components/OhmsLawCalculator'
 import Resources from './components/Resources'
 import Footer from './components/Footer'
@@ -47,6 +48,7 @@ export default function App() {
           <UnitSection key={unit.id} unit={unit} />
         ))}
         <ProjectGrid />
+        <StudentReflections />
         <OhmsLawCalculator />
         <Resources />
       </main>
